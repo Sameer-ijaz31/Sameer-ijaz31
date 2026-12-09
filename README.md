@@ -14,15 +14,6 @@ I specialize in WordPress, Shopify, Elementor Pro, WooCommerce, and Frontend Dev
 
 ## 🛠️ Technical Skills
 
-- WordPress
-- Shopify
-- WooCommerce
-- Elementor
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- PHP
 - **Frontend :** HTML , CSS , Javascript , Bootstrap
 - **CMS & E-commerce:** Wordpress , Elementor , Elementor pro , Woocommerce , Shopfiy
 - **Development:** PHP , SQL
