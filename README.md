@@ -34,7 +34,7 @@ WordPress website project.
 
 ## 🎓 Certifications
 
-<img width="1753" height="1239" alt="IT for Business Success" src="https://github.com/user-attachments/assets/724c1306-f95c-436c-af36-6eb62bcacc52" />
+<img width="700 " height="300" alt="IT for Business Success" src="https://github.com/user-attachments/assets/724c1306-f95c-436c-af36-6eb62bcacc52" />
 <img width="1753" height="1239" alt="Business Email" src="https://github.com/user-attachments/assets/824aa258-110a-482a-a524-686b0e7fcde0" />
 <img width="1753" height="1239" alt="AI for Business Professionals" src="https://github.com/user-attachments/assets/d212abb2-8bf7-411e-ad60-8c3ba78f6b49" />
 <img width="1649" height="1275" alt="Coursera LH3U4UTP1596" src="https://github.com/user-attachments/assets/cbafa2ed-4443-4811-9aa0-a270e5b4556f" />
