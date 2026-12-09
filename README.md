@@ -41,6 +41,16 @@ WordPress website project.
 <img width="250" height="150" alt="Sameer Ijaz" src="https://github.com/user-attachments/assets/21ce50e0-bce2-4f88-af34-ec536c630b42" />
 <img width="250" height="150" alt="AI for Beginners" src="https://github.com/user-attachments/assets/b0340736-ec21-48e0-b4ab-6a06df18be5c" />
 <img width="250" height="150" alt="Social Media Marketing" src="https://github.com/user-attachments/assets/86b8e09a-2529-44cc-a19f-3f60324d661b" />
+<img width="250" height="150" alt="1671653724153" src="https://github.com/user-attachments/assets/fd62224a-310f-4b57-9e4a-c5c2dc356971" />
+<img width="250" height="150" alt="Screenshot 2023-08-25 203117" src="https://github.com/user-attachments/assets/313f80fb-aca4-47ea-9689-ebe81a01006b" />
+<img width="250" height="150" alt="Screenshot 2023-10-04 225553" src="https://github.com/user-attachments/assets/9107e6c0-676b-431a-a925-8b2b62348839" />
+<img width="250" height="150" alt="IMG_20240704_124621" src="https://github.com/user-attachments/assets/c32d953d-6fad-4cc5-a267-f93a18ed1462" />
+<img width="250" height="150" alt="IMG-20221222-WA0002" src="https://github.com/user-attachments/assets/d3fea825-4ac1-4c18-bc58-c150facdefb1" />
+<img width="250" height="150" alt="UC-2682ebc1-7835-417e-a7d5-7643458cf33f" src="https://github.com/user-attachments/assets/1b306c6a-90b6-46c2-8142-9c464cb346aa" />
+<img width="250" height="150" alt="1734336200941" src="https://github.com/user-attachments/assets/99e3855e-00a6-4174-8343-e6729917d260" />
+<img width="250" height="150" alt="1734336079204" src="https://github.com/user-attachments/assets/5324b404-af24-4ccf-b948-bdda09b07869" />
+<img width="250" height="150" alt="1734335993297" src="https://github.com/user-attachments/assets/b7040b87-2dfc-4c1e-9c0e-580decfbaaa3" />
+
 
 ## 💼 Experience
 
