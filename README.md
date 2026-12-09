@@ -49,7 +49,7 @@ _Freelancer | Jan 2026 - Present_
 - Optimize website performance, responsiveness and user experience.
 - Implement on-page SEO and website content improvements. 
 
-**WordPress Developer **
+**WordPress Developer**
 
 _NeXskill - Be Productive | Jan 2025 - Dec 2025_ 
 
@@ -59,25 +59,33 @@ _NeXskill - Be Productive | Jan 2025 - Dec 2025_
 - Implemented on-page SEO best practices to improve website visibility.
 - Focused on responsive layouts and user experience. 
 
-**WordPress Developer & Social Media Management **
-ZMG-Enterprises | Oct 2023 - Jan 2025 
-Developed and managed social media strategies to strengthen brand presence.
-Created content calendars and managed social media content.
-Engaged with online communities and supported audience interaction.
-Maintained and updated the corporate website.
-Ensured website functionality, performance and consistent online branding 
+**WordPress Developer & Social Media Management** 
 
-**Frontend Developer Internship **
-CodeClause | May 2023 - June 2023 
-Completed a one-month remote internship focused on HTML, CSS, JavaScript and Bootstrap 
+_ZMG-Enterprises | Oct 2023 - Jan 2025_
 
-**Frontend Developer Internship **
-Codsoft | April 2023 - May 2023 
-Completed a one-month remote internship focused on HTML, CSS, JavaScript and Bootstrap 
+- Developed and managed social media strategies to strengthen brand presence.
+- Created content calendars and managed social media content.
+- Engaged with online communities and supported audience interaction.
+- Maintained and updated the corporate website.
+- Ensured website functionality, performance and consistent online branding 
 
-**Frontend Developer Internship **
-IT Experts Technology | Oct 2022 - Dec 2022 
-Completed a three-month remote internship focused on HTML, CSS, JavaScript and Bootstrap. 
+**Frontend Developer Internship**
+
+_CodeClause | May 2023 - June 2023_
+
+- Completed a one-month remote internship focused on HTML, CSS, JavaScript and Bootstrap 
+
+**Frontend Developer Internship**
+
+_Codsoft | April 2023 - May 2023_
+
+- Completed a one-month remote internship focused on HTML, CSS, JavaScript and Bootstrap 
+
+**Frontend Developer Internship**
+
+_IT Experts Technology | Oct 2022 - Dec 2022_
+
+- Completed a three-month remote internship focused on HTML, CSS, JavaScript and Bootstrap. 
 
 ## 🤝 Let's Connect
 
