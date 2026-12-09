@@ -29,7 +29,6 @@ NCBA&E University
 
 **Intermediate – ICS (Physics)**
 Government Shalimar Graduate College Lahore 
-
 2018 – 2020
 
 ## 🎓 Certifications
