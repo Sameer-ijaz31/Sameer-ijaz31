@@ -23,6 +23,11 @@ I specialize in WordPress, Shopify, Elementor Pro, WooCommerce, and Frontend Dev
 - JavaScript
 - Bootstrap
 - PHP
+- **Frontend :** HTML , CSS , Javascript , Bootstrap
+- **CMS & E-commerce:** Wordpress , Elementor , Elementor pro , Woocommerce , Shopfiy
+- **Development:** PHP , SQL
+- **Website Optimization :** Performance optimization , caching image optimization , core web vitals
+- **Additional :** On-page SEO , Responsive Design
 
 ## 💼 Featured Projects
 
