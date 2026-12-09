@@ -38,22 +38,26 @@ Certificates and professional learning credentials will be listed here.
 ## 💼 Experience
 
 **WordPress Developer & Shopify Developer** 
-Freelancer | Jan 2026 - Present
-Develop responsive business websites and eCommerce stores using WordPress and Shopify.
-Customize Shopify themes, layouts, homepage sections and product pages.
-Build and customize WordPress websites using Elementor and WooCommerce.
-Manage product listings, collections, variants and store configurations.
-Work with HTML, CSS, JavaScript, PHP.
-Optimize website performance, responsiveness and user experience.
-Implement on-page SEO and website content improvements. 
+
+_Freelancer | Jan 2026 - Present
+_
+- Develop responsive business websites and eCommerce stores using WordPress and Shopify.
+- Customize Shopify themes, layouts, homepage sections and product pages.
+- Build and customize WordPress websites using Elementor and WooCommerce.
+- Manage product listings, collections, variants and store configurations.
+- Work with HTML, CSS, JavaScript, PHP.
+- Optimize website performance, responsiveness and user experience.
+- Implement on-page SEO and website content improvements. 
 
 **WordPress Developer **
-NeXskill - Be Productive | Jan 2025 - Dec 2025 
-Developed and maintained responsive corporate websites and landing pages using WordPress and Elementor Pro.
-Optimized website loading speed and Core Web Vitals through caching and image optimization.
-Configured lead-generation plugins and website functionalities.
-Implemented on-page SEO best practices to improve website visibility.
-Focused on responsive layouts and user experience. 
+
+_NeXskill - Be Productive | Jan 2025 - Dec 2025_ 
+
+- Developed and maintained responsive corporate websites and landing pages using WordPress and Elementor Pro.
+- Optimized website loading speed and Core Web Vitals through caching and image optimization.
+- Configured lead-generation plugins and website functionalities.
+- Implemented on-page SEO best practices to improve website visibility.
+- Focused on responsive layouts and user experience. 
 
 **WordPress Developer & Social Media Management **
 ZMG-Enterprises | Oct 2023 - Jan 2025 
