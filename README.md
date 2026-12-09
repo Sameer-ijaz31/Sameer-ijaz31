@@ -34,13 +34,13 @@ WordPress website project.
 
 ## 🎓 Certifications
 
-<img width="700 " height="300" alt="IT for Business Success" src="https://github.com/user-attachments/assets/724c1306-f95c-436c-af36-6eb62bcacc52" />
-<img width="1753" height="1239" alt="Business Email" src="https://github.com/user-attachments/assets/824aa258-110a-482a-a524-686b0e7fcde0" />
-<img width="1753" height="1239" alt="AI for Business Professionals" src="https://github.com/user-attachments/assets/d212abb2-8bf7-411e-ad60-8c3ba78f6b49" />
-<img width="1649" height="1275" alt="Coursera LH3U4UTP1596" src="https://github.com/user-attachments/assets/cbafa2ed-4443-4811-9aa0-a270e5b4556f" />
-<img width="1754" height="1239" alt="Sameer Ijaz" src="https://github.com/user-attachments/assets/21ce50e0-bce2-4f88-af34-ec536c630b42" />
-<img width="1753" height="1239" alt="AI for Beginners" src="https://github.com/user-attachments/assets/b0340736-ec21-48e0-b4ab-6a06df18be5c" />
-<img width="1753" height="1239" alt="Social Media Marketing" src="https://github.com/user-attachments/assets/86b8e09a-2529-44cc-a19f-3f60324d661b" />
+<img width="250 " height="150" alt="IT for Business Success" src="https://github.com/user-attachments/assets/724c1306-f95c-436c-af36-6eb62bcacc52" />
+<img width="250" height="150" alt="Business Email" src="https://github.com/user-attachments/assets/824aa258-110a-482a-a524-686b0e7fcde0" />
+<img width="250" height="150" alt="AI for Business Professionals" src="https://github.com/user-attachments/assets/d212abb2-8bf7-411e-ad60-8c3ba78f6b49" />
+<img width="250" height="150" alt="Coursera LH3U4UTP1596" src="https://github.com/user-attachments/assets/cbafa2ed-4443-4811-9aa0-a270e5b4556f" />
+<img width="250" height="150" alt="Sameer Ijaz" src="https://github.com/user-attachments/assets/21ce50e0-bce2-4f88-af34-ec536c630b42" />
+<img width="250" height="150" alt="AI for Beginners" src="https://github.com/user-attachments/assets/b0340736-ec21-48e0-b4ab-6a06df18be5c" />
+<img width="250" height="150" alt="Social Media Marketing" src="https://github.com/user-attachments/assets/86b8e09a-2529-44cc-a19f-3f60324d661b" />
 
 ## 💼 Experience
 
