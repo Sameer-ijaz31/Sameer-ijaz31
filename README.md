@@ -20,13 +20,16 @@ I specialize in WordPress, Shopify, Elementor Pro, WooCommerce, and Frontend Dev
 - **Website Optimization :** Performance optimization , caching image optimization , core web vitals
 - **Additional :** On-page SEO , Responsive Design
 
-## 💼 Featured Projects
+## 💼 Education
 
-### 1. Solaripk
-Shopify store project.
+### 1.Bachelor of Computer Science
+NCBA&E University  
+2020 – 2024
 
-### 2. Shopandshines
-WordPress website project.
+
+### 2. Intermediate – ICS (Physics)
+Government Shalimar Graduate College Lahore 
+2018 – 2020
 
 ## 🎓 Certifications
 
