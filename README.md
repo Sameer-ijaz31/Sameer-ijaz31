@@ -39,8 +39,8 @@ Certificates and professional learning credentials will be listed here.
 
 **WordPress Developer & Shopify Developer** 
 
-_Freelancer | Jan 2026 - Present
-_
+_Freelancer | Jan 2026 - Present_
+
 - Develop responsive business websites and eCommerce stores using WordPress and Shopify.
 - Customize Shopify themes, layouts, homepage sections and product pages.
 - Build and customize WordPress websites using Elementor and WooCommerce.
