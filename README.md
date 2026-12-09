@@ -24,16 +24,16 @@ I specialize in WordPress, Shopify, Elementor Pro, WooCommerce, and Frontend Dev
 
 - **Bachelor of Computer Science**
 
-NCBA&E University  
+    NCBA&E University  
 
-2020 – 2024
+    2020 – 2024
 
 
 - **Intermediate – ICS (Physics)**
 
-Government Shalimar Graduate College Lahore 
+    Government Shalimar Graduate College Lahore 
 
-2018 – 2020
+    2018 – 2020
 
 ## 🎓 Certifications
 
